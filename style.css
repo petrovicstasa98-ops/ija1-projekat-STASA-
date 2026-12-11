@@ -1,0 +1,290 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #f1e3ce;
+    color: #000000;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1b302d;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #00704a;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bolder;
+
+
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: 1.5px solid;
+}
+
+nav a:hover,
+nav a.aktivan {
+    background-color: #00704a;
+    color: #ffffff;
+}
+
+h2 {
+    color: #1e3932;
+    margin-top: 0px;
+    font-size: 25px;
+}
+
+h3 {
+    color: #00704a;
+    margin: 10px 0px 5px 0px;
+    font-size: 20px;
+}
+
+section {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0px 20px;
+    animation: pojavljivanje 1s ease-out;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    background-color: #1e3932;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    color: #a0ffc6;
+    font-size: 32px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-tekst {
+    flex: 1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-slika {
+    flex: 1;
+    text-align: center;
+ 
+}
+
+.hero-slika img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+button {
+    display: inline-block;
+    background-color: #cba258;
+    color: #1e3932;
+    text-decoration: none;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #00704a;
+    color: #ffffff;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.o-nama {
+    border-left: 6px solid #cba258;
+    padding-left: 25px;
+}
+
+.ponuda h2,
+.radno-vreme h2 {
+    text-align: center;
+}
+
+.kartice {
+    display: flex;
+    gap: 20px;
+}
+
+.kartica {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 15px;
+    border-top: 5px solid #00704a;
+    border-radius: 6px;
+    text-align: center;
+    transition: transform 0.3s , box-shadow 0.3s;
+}
+
+.kartica:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.kartica img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    max-width: 500px;
+    margin: 0px auto;
+    background-color: #ffffff;
+    border: 2px solid rgb(213, 192, 123);
+
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e3dccb;
+}
+
+td:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: #00704a;
+}
+
+.galerija {
+    text-align: center;
+}
+
+.galerija h2 {
+    display: inline-block;
+    border-bottom: 3px solid #cba258;
+    padding-bottom: 5px;
+}
+
+.fotografije {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.slika {
+    width: 260px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 6px;
+    border-top: 5px solid #00704a;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s , box-shadow 0.3s ;
+}
+
+.slika:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+.slika img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.kontakt {
+    max-width: 450px;
+    text-align: center;
+}
+
+.kontakt-forma {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 6px;
+    border-top: 5px solid #00704a;
+    text-align: left;
+}
+
+.kontakt-forma label {
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #1e3932;
+}
+
+.kontakt-forma input,
+.kontakt-forma textarea {
+    padding: 9px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    font-size: 15px;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+.kontakt-forma input:focus,
+.kontakt-forma textarea:focus {
+    border-color: #00704a;
+    background-color: #f0f8f5;
+}
+
+.kontakt-forma button {
+    margin-top: 20px;
+}
+
+@keyframes pojavljivanje {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero,
+    .kartice {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 500px) {
+    nav a {
+        margin: 0px 3px;
+        padding: 6px 10px;
+    }
+
+    .slika {
+        width: 100%;
+    }
+}
+
